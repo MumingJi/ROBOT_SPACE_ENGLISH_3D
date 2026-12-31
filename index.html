@@ -256,13 +256,13 @@
   #screenMenu{justify-content:stretch;}
   #screenMenu .panel{width:100%;flex:1;margin:0;padding:0;background:none;border:0;box-shadow:none;display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto auto 1fr auto auto;justify-content:center;gap:10px;pointer-events:none;}
   #screenMenu h2,#screenMenu .sub-th{grid-column:1/-1;color:#fff0d5;text-shadow:0 3px 0 #7a5cc9;margin:0;}
-  #screenMenu h2{margin-top:52px;}
+  #screenMenu h2{margin-top:28px;}
   .colors{grid-column:1/-1;display:flex;justify-content:center;gap:10px;}
   .colors button{pointer-events:auto;font:700 14px Mali,sans-serif;color:#4a3d73;border:3px solid transparent;border-radius:99px;padding:6px 16px;background:#ffaed0;cursor:pointer;}
   .colors button[data-c="1"]{background:#9ff0d9;} .colors button[data-c="2"]{background:#aad8ff;}
   .colors button.on{border-color:#fff;box-shadow:0 0 12px #fff;}
   #screenMenu .mission{width:auto;grid-row:5;margin:0;padding:10px 20px;border-radius:99px;}
-  #screenMenu .mission .mi,#screenMenu .mission .go,#screenMenu .mission .m-th,#screenMenu .mission .m-num{display:none;}
+  #screenMenu .mission .mi,#screenMenu .mission .go,#screenMenu .mission .m-num{display:none;}
   #screenMenu .mission .m-en{font-size:16px;} #screenMenu .mission .stars{font-size:14px;text-align:center;}
   #screenMenu .menu-foot{grid-column:1/-1;grid-row:6;margin:0;} #screenMenu .menu-foot button{pointer-events:auto;}
   #story{position:absolute;inset:0;pointer-events:auto;z-index:30;}
@@ -272,60 +272,31 @@
   #story p{margin:0 0 10px;font-weight:700;font-size:clamp(17px,3.4vw,23px);}
   #story .bigbtn{font-size:20px;}
 
-/* ===== cozy toy-space skin ===== */
-:root{--ink:#24475c;--ink-soft:#557284;--leaf:#9fcb98;--paper:#fff3d6;--stitch:#e8b9a0}
-body{color:var(--ink)}
-.screen{background:none}
-.panel,.prompt,#shootHud .prompt,#shootHud .roundInfo,#missionPill,#repairHud,#screenTitle .title-bottom{
- background:var(--paper);border:0;outline:2px dashed var(--stitch);outline-offset:-7px;box-shadow:0 6px 0 rgba(20,40,60,.25)}
-#screenTitle .title-bottom{padding:24px 28px 18px;border-radius:28px;rotate:-2deg;max-width:min(92vw,400px);align-items:center;text-align:center;pointer-events:auto}
-.panel,.mission{border-radius:24px}
-.kicker{display:none}
-.title-en,.bigbtn,.panel h2,.mission .m-en,.prompt .s,#missionPill .nm{font-family:'Fredoka','Mali',sans-serif;font-weight:700;letter-spacing:0}
-.title-en,.title-en span,.title-en .t3d{color:#f7f5ea;background:none;-webkit-text-fill-color:currentColor;filter:none;text-shadow:0 6px 0 #24475c;animation:none}
-.title-en .t3d{color:#ffd56b}
-.title-th{text-shadow:0 3px 0 #24475c}
-.hint,.credit{color:var(--ink-soft);text-shadow:none}
-.bigbtn,.bigbtn.lav,.bigbtn.mint{background:var(--leaf);color:var(--ink);border:0;text-shadow:none;box-shadow:0 5px 0 #6c9d73}
-.bigbtn.lav{background:#f6c667;box-shadow:0 5px 0 #c9923a}
-.bigbtn.mint{background:#9fd3e0;box-shadow:0 5px 0 #6aa3b3}
-.bigbtn:active{box-shadow:0 1px 0 #6c9d73}
-.panel h2,.iconbtn svg{color:var(--ink)}
-.iconbtn{background:var(--paper);border:0;box-shadow:0 4px 0 #cdb48f}
-.iconbtn svg{stroke:var(--ink)} .iconbtn svg .fill{fill:var(--ink)}
-.mission{background:#fffaf0;border:0;box-shadow:0 4px 0 #e3cfa6}
-#shootHud .prompt .s,#shootHud .prompt .t,#shootHud .roundInfo:before{color:var(--ink)}
+#screenMenu .mission .m-th{text-align:center;}
 
-/* ===== hand-drawn lines ===== */
-.panel,.prompt,#shootHud .prompt,#shootHud .roundInfo,#missionPill,#repairHud,#screenTitle .title-bottom,#wordcard,#tip,.mission{
- background:#fdf3d8;outline:0;border:6px solid #55b368;border-radius:22px 14px 26px 12px/14px 26px 12px 24px;
- box-shadow:0 0 0 3px #fdfbef,0 8px 0 3px rgba(31,74,56,.3)}
-.bigbtn,.bigbtn.lav,.bigbtn.mint,.iconbtn,.smallbtn,.mission .go{
- border:3px solid #1f4a38;border-radius:18px 26px 16px 24px/24px 16px 26px 18px}
-.mission{border-width:4px}
-body,body *{font-family:'Patrick Hand','Mali',cursive !important}
-#wordcard .en,#wordcard .th,#tip .en,#tip .th,.prompt .s,.prompt .t,.panel h2,.mission .m-en,.mission .m-th{color:#1f5a35}
-.title-en,.title-en span,.title-en .t3d{text-shadow:-3px -2px 0 #1f4a38,3px -3px 0 #1f4a38,-3px 3px 0 #1f4a38,3px 2px 0 #1f4a38,0 8px 0 #1f4a38}
-
-/* ===== sketched frames ===== */
-.panel,.prompt,#shootHud .prompt,#shootHud .roundInfo,#missionPill,#repairHud,#screenTitle .title-bottom,#wordcard,#tip,.mission,
-.bigbtn,.bigbtn.lav,.bigbtn.mint,.iconbtn,.smallbtn,.mission .go{
- border:11px solid transparent;border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%232a1f55%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M14%209C45%205%2078%2012%20108%208Q115%209%20113%2020C109%2048%20116%2076%20111%20106Q110%20114%2099%20112C70%20108%2042%20116%2013%20111Q6%20110%208%2099C12%2072%204%2042%209%2015Q10%209%2019%208%22%20stroke-width%3D%223.2%22/%3E%3Cpath%20d%3D%22M9%2014C40%2011%2080%205%20112%2013M110%208C114%2040%20108%2080%20114%20111M113%20107C80%20114%2040%20107%208%20113M11%20111C6%2080%2012%2040%206%208%22%20stroke-width%3D%221.3%22%20opacity%3D%22.7%22/%3E%3C/svg%3E") 22 / 16px / 3px stretch;border-radius:14px;background-clip:padding-box;box-shadow:none;outline:0}
-.iconbtn{border-width:7px;border-image-width:11px}
-
-/* ===== space candy colours ===== */
-:root{--ink:#2f2463;--ink-soft:#64579c}
-.panel,.prompt,#shootHud .prompt,#shootHud .roundInfo,#missionPill,#repairHud,#screenTitle .title-bottom,#wordcard,#tip{background:#f1eaff}
-.mission,.mission.m1,.mission.m2{background:#ffc4dd;border-radius:20px;background-clip:border-box;border:4px solid #2f2463;border-image:none;box-shadow:0 6px 0 #171240}
-.mission.m2{background:#a9f0dc}
-.smallbtn,.iconbtn{background:#d9ccff;color:#2f2463;border:3px solid #2f2463;border-image:none;border-radius:16px 22px 14px 20px;box-shadow:0 4px 0 #171240}
-.bigbtn,.bigbtn.lav,.bigbtn.mint{background:#ffd76e;color:#2f2463}
-.mission .m-en,.mission .m-th,#wordcard .en,#wordcard .th,#tip .en,#tip .th,.prompt .s,.prompt .t,.panel h2{color:#2f2463}
-.title-en,.title-en span,.title-en .t3d{text-shadow:-3px -2px 0 #2f2463,3px -3px 0 #2f2463,-3px 3px 0 #2f2463,3px 2px 0 #2f2463,0 8px 0 #2f2463}
+/* ===== game polish ===== */
+#fx{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden;box-shadow:inset 0 0 140px 30px rgba(16,11,46,.55)}
+#fx i{position:absolute;left:100%;top:8%;width:130px;height:3px;border-radius:9px;opacity:0;
+ background:linear-gradient(90deg,#fff,rgba(190,170,255,0));animation:shoot 7s linear infinite}
+#fx i:nth-child(2){left:75%;top:2%;animation-delay:2.6s}
+#fx i:nth-child(3){left:105%;top:34%;animation-delay:4.9s;width:90px}
+@keyframes shoot{0%{opacity:0;transform:rotate(-24deg) translateX(0)}3%{opacity:.9}16%,100%{opacity:0;transform:rotate(-24deg) translateX(-55vw)}}
+.screen:not(.hidden){animation:screenIn .45s ease-out}
+@keyframes screenIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#screenMenu .mission{display:flex;gap:10px;padding:9px 20px 9px 10px;border:3px solid #fff;background:linear-gradient(180deg,#fff,#eee6ff);box-shadow:0 6px 0 #a996e6,0 12px 28px rgba(20,10,60,.45)}
+#screenMenu .mission .mi{display:grid;width:50px;height:50px;border-radius:50%}
+#screenMenu .mission .mi svg{width:36px;height:36px}
+#screenMenu h2{font-size:clamp(34px,5vw,52px);text-shadow:0 4px 0 #7a5cc9,0 0 26px rgba(200,175,255,.85)}
+.mission,.bigbtn,.smallbtn,.colors button,.iconbtn{transition:transform .15s,filter .15s}
+@media (hover:hover){.mission:hover,.bigbtn:hover,.smallbtn:hover,.colors button:hover,.iconbtn:hover{transform:translateY(-4px) scale(1.04);filter:brightness(1.07)}}
+button:focus-visible{outline:3px solid #ffe29a;outline-offset:3px}
+@media (max-width:560px){#screenMenu .mission .mi{display:none}#screenMenu .mission{padding:9px 14px}}
+@media (prefers-reduced-motion:reduce){#fx i,.screen:not(.hidden){animation:none}}
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
+<div id="fx" aria-hidden="true"><i></i><i></i><i></i></div>
 <div id="ui">
 
   <!-- ================= HUD ================= -->
@@ -397,7 +368,7 @@ body,body *{font-family:'Patrick Hand','Mali',cursive !important}
     <div class="panel">
       <h2>เลือกเกม</h2>
       <div class="sub-th">เลือกสีหุ่น แล้วออกผจญภัย</div>
-      <div class="colors"><button data-c="0">ชมพู</button><button data-c="1">มินต์</button><button data-c="2">ฟ้า</button></div>
+      <div class="colors"><button data-c="3" style="background:#d9ccff">ม่วง</button><button data-c="0">ชมพู</button><button data-c="1">มินต์</button><button data-c="2">ฟ้า</button></div>
       <button class="mission m1" data-m="1">
         <div class="mi">
           <svg viewBox="0 0 54 54"><line x1="27" y1="12" x2="27" y2="4" stroke="#ff7fb3" stroke-width="4" stroke-linecap="round"/><circle cx="27" cy="3" r="3.5" fill="#ffd66b" stroke="#fff" stroke-width="2"/><rect x="9" y="12" width="36" height="30" rx="12" fill="#fff6e9" stroke="#b9a6ff" stroke-width="3"/><rect x="16" y="20" width="22" height="13" rx="6" fill="#b9a6ff"/><circle cx="22" cy="26" r="2.6" fill="#4a3d73"/><circle cx="32" cy="26" r="2.6" fill="#4a3d73"/><rect x="20" y="36" width="14" height="4" rx="2" fill="#ff7fb3"/></svg>
@@ -405,7 +376,7 @@ body,body *{font-family:'Patrick Hand','Mali',cursive !important}
         <div>
           <div class="m-num">MISSION 01</div>
           <div class="m-en">Repair the robot</div>
-          <div class="m-th">ประกอบหุ่นยนต์ เรียนคำศัพท์ร่างกาย</div>
+          <div class="m-th">ประกอบหุ่นยนต์</div>
           <div class="stars" data-s="m1">&#9733;&#9733;&#9733;</div>
         </div>
         <div class="go">GO</div>
@@ -417,7 +388,7 @@ body,body *{font-family:'Patrick Hand','Mali',cursive !important}
         <div>
           <div class="m-num">MISSION 02</div>
           <div class="m-en">Shoot vocabulary planets</div>
-          <div class="m-th">ยิงดาวเคราะห์คำศัพท์ ให้ตรงกับรูปทรงก่อนหมดเวลา</div>
+          <div class="m-th">ยิงดาวคำศัพท์</div>
           <div class="stars" data-s="m2">&#9733;&#9733;&#9733;</div>
         </div>
         <div class="go">GO</div>
@@ -709,10 +680,10 @@ function smat(color, opt){
   return new THREE.MeshToonMaterial({ color, gradientMap: TOON,
     emissive: opt.emissive || 0x000000, emissiveIntensity: opt.ei === undefined ? 1 : opt.ei * .4 });
 }
-const TOON = new THREE.DataTexture(new Uint8Array([150,150,150, 255,255,255, 255,255,255]), 3, 1, THREE.RGBFormat);
+const TOON = new THREE.DataTexture(new Uint8Array([188,178,180, 232,226,224, 255,255,255]), 3, 1, THREE.RGBFormat);
 TOON.minFilter = TOON.magFilter = THREE.NearestFilter; TOON.needsUpdate = true;
 /* hand-drawn outline: back faces pushed out by an uneven amount */
-const INK = new THREE.MeshBasicMaterial({ color:0x2a1f55, side:THREE.BackSide });
+const INK = new THREE.MeshBasicMaterial({ color:0x1b1530, side:THREE.BackSide });
 function inkGeom(src){
   if (src.userData.ink) return src.userData.ink;
   const g = src.clone(), p = g.attributes.position, n = g.attributes.normal, sum = {};
@@ -721,7 +692,7 @@ function inkGeom(src){
   const keys = []; for (let i=0;i<p.count;i++) keys.push(key(i));
   for (let i=0;i<p.count;i++){
     const v = sum[keys[i]].clone().normalize(), x = p.getX(i), y = p.getY(i), z = p.getZ(i);
-    const w = .022;
+    const w = .027 + .008*Math.sin(x*17 + y*23 + z*13);
     p.setXYZ(i, x+v.x*w, y+v.y*w, z+v.z*w);
   }
   return (src.userData.ink = g);
@@ -733,14 +704,15 @@ function inkify(root){
   });
 }
 const MAT = {
-  cream: smat(0xffe2bd), white: smat(0xfffaf0, {rough:.35}), plate: smat(0xcdbcff, {rough:.4}),
-  mint: smat(0x72e3c2), pink: smat(0xff86bb), pinkSoft: smat(0xffaed0), lav: smat(0x9f86ff), lavSoft: smat(0xc4b0ff),
-  sun: smat(0xffc43d), dark: smat(0x342a5a, {rough:.3}),
-  blush: smat(0xff7fb0, {emissive:0xff6fa8, ei:.2}),
-  heart: smat(0xff5c9e, {emissive:0xff3d8c, ei:.8, rough:.25}),
-  antenna: smat(0xff6fb0, {emissive:0xff3d92, ei:.55, rough:.25}),
-  glowMint: smat(0xa8fff0, {emissive:0x5ff0d8, ei:1.2, rough:.2}),
-  metal: smat(0x7f72b8, {rough:.3, metal:.35}),
+  cream: smat(0xf1ebff), white: smat(0xfbf6ff), plate: smat(0x2b2148),
+  mint: smat(0xece5ff), pink: smat(0xe6ddfc), pinkSoft: smat(0xc9b8f4), lav: smat(0xa996e6), lavSoft: smat(0xd8ccf8),
+  sun: smat(0xffe29a), dark: smat(0x2b2148),
+  face: new THREE.MeshBasicMaterial({ color:0xfff1e0 }),
+  blush: smat(0xff9fbb, {emissive:0xff7fa5, ei:.6}),
+  heart: smat(0xff8fb1, {emissive:0xff5c8e, ei:.6}),
+  antenna: smat(0xfff0dc, {emissive:0xffd9a8, ei:.4}),
+  glowMint: smat(0xd9d0ff, {emissive:0xa996e6, ei:1}),
+  metal: smat(0xb4a4e8),
   ghost: new THREE.MeshBasicMaterial({ color:0xffffff, transparent:true, opacity:.14, depthWrite:false }),
   ghostGlow: new THREE.MeshBasicMaterial({ color:0xc9f7ff, transparent:true, opacity:.35, depthWrite:false, blending:THREE.AdditiveBlending })
 };
@@ -858,14 +830,22 @@ function addLights(scene, opt){
   }
   scene.add(dir); scene.add(dir.target);
   const fill = new THREE.DirectionalLight(opt.fill || 0xffb6dc, .14); fill.position.set(-6, 3.5, -3); scene.add(fill);
+  const rimL = new THREE.DirectionalLight(0x9fc8ff, .28); rimL.position.set(5, 4, -6); scene.add(rimL);
   return { hemi, dir, fill };
 }
 
 /* ================= space scenery ================= */
+function skyTexture(){
+  const c = document.createElement('canvas'); c.width = 4; c.height = 256; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0,0,0,256);
+  gr.addColorStop(0,'#211d52'); gr.addColorStop(.55,'#3b357c'); gr.addColorStop(1,'#8278c9');
+  g.fillStyle = gr; g.fillRect(0,0,4,256);
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t;
+}
 function addStarfield(scene, count, radius){
   count = count || 900; radius = radius || 70;
   const pos = new Float32Array(count*3), col = new Float32Array(count*3), c = new THREE.Color();
-  const palette = [0xffffff, 0xffe6f3, 0xd8e8ff, 0xfff3c9, 0xe0d6ff];
+  const palette = [0xffffff, 0xf2e9ff, 0xd9d2ff, 0xffe9ad, 0xffe0ec];
   for (let i=0;i<count;i++){
     const u = rand(-1,1), th = rand(0, Math.PI*2), r = radius*rand(.6,1);
     const s = Math.sqrt(1-u*u);
@@ -882,23 +862,28 @@ function addStarfield(scene, count, radius){
 }
 function addNebula(scene, k){
   const g = new THREE.Group(), m = new THREE.MeshBasicMaterial({ color:0xffe7a3, fog:false });
-  const geo = new THREE.OctahedronGeometry(1,0);
+  const sh = new THREE.Shape();
+  for (let i=0;i<10;i++){ const a = i/10*Math.PI*2 + Math.PI/2, r = i%2 ? .55 : 1.1; sh[i ? 'lineTo' : 'moveTo'](Math.cos(a)*r, Math.sin(a)*r); }
+  const geo = new THREE.ShapeGeometry(sh);
+  [[-16,9,0xff9fd0],[15,4,0x7fd8ff],[2,15,0xb49cff],[-10,-3,0x8f7bff]].forEach(([x,y,c]) => {
+    const n = new THREE.Sprite(new THREE.SpriteMaterial({ map: TEX.glow, color:c, transparent:true, opacity:.2, depthWrite:false, fog:false, blending:THREE.AdditiveBlending }));
+    n.position.set(x*k, y, -36); n.scale.set(30, 18, 1); g.add(n); });
   for (let i=0;i<22;i++){
     const d = new THREE.Mesh(geo, m), r = rand(.12,.34);
-    d.scale.set(r*.55, r, r*.2); d.position.set(rand(-22,22)*k, rand(-4,17), rand(-34,-24)); g.add(d);
+    d.scale.setScalar(r*1.2); d.rotation.z = rand(-.3,.3); d.position.set(rand(-22,22)*k, rand(-4,17), rand(-34,-24)); g.add(d);
   }
   scene.add(g); return g;
 }
 /* little garden moon under Bobo */
 function addIsland(scene, R){
   const g = new THREE.Group(), add = (geo,c,x,y,z) => { const o = mesh(geo, smat(c,{flat:true}), x,y,z); o.receiveShadow = true; g.add(o); return o; };
-  add(new THREE.CylinderGeometry(R, R*.55, 1.2, 11), 0x6d5bb0, 0, -.92, 0);
-  add(new THREE.CylinderGeometry(R*1.04, R*1.04, .3, 22), 0xa993e8, 0, -.3, 0);
+  add(new THREE.CylinderGeometry(R, R*.55, 1.2, 11), 0x4f468f, 0, -.92, 0);
+  add(new THREE.CylinderGeometry(R*1.04, R*1.04, .3, 22), 0x8a80d0, 0, -.3, 0);
   for (let i=0;i<9;i++){
     const a = Math.PI*1.02 + i/8*Math.PI*.96, x = Math.cos(a)*R*.86, z = Math.sin(a)*R*.86;
-    if (i%3===0){ add(new THREE.CylinderGeometry(.08,.12,.6,7), 0x8a6bb8, x, .1, z); add(new THREE.IcosahedronGeometry(.42,1), 0x63cdbb, x, .65, z); }
+    if (i%3===0){ add(new THREE.CylinderGeometry(.08,.12,.6,7), 0x8a6bb8, x, .1, z); add(new THREE.IcosahedronGeometry(.42,1), 0xa89ae0, x, .65, z); }
     else if (i%3===1){ add(new THREE.DodecahedronGeometry(.24,0), 0xbcd4ff, x, 0, z); }
-    else { add(new THREE.CylinderGeometry(.06,.08,.2,7), 0xfff3d6, x, -.05, z); add(new THREE.SphereGeometry(.18,9,6,0,Math.PI*2,0,Math.PI/2), 0xff8fbd, x, .04, z); }
+    else { add(new THREE.CylinderGeometry(.06,.08,.2,7), 0xfff3d6, x, -.05, z); add(new THREE.SphereGeometry(.18,9,6,0,Math.PI*2,0,Math.PI/2), 0xc7a6dc, x, .04, z); }
   }
   scene.add(g); return g;
 }
@@ -943,23 +928,16 @@ function toyAsteroid(r, color){
 /* ================= robot builder ================= */
 function buildHead(){
   const g = new THREE.Group();
-  const h = mesh(new THREE.SphereGeometry(.7, 40, 28), MAT.white); h.scale.set(1, .9, .95); h.castShadow = true; h.receiveShadow = true; g.add(h);
-  const plate = mesh(new THREE.SphereGeometry(.5, 36, 24), MAT.plate, 0, 0, .48); plate.scale.set(1, .75, .55); g.add(plate);
-  const eyeGeo = new THREE.SphereGeometry(.085, 18, 14);
-  const eL = mesh(eyeGeo, MAT.dark, -.19, .07, .74); eL.scale.set(1, 1.25, .55);
-  const eR = mesh(eyeGeo, MAT.dark, .19, .07, .74); eR.scale.set(1, 1.25, .55);
-  g.add(eL); g.add(eR);
-  [eL, eR].forEach(e => { e.scale.set(1.35, 1.6, .55); e.add(mesh(new THREE.SphereGeometry(.028, 10, 8), MAT.white, .025, .03, .085)); });
-  const smile = mesh(new THREE.TorusGeometry(.09, .022, 8, 20, Math.PI), MAT.dark, 0, -.06, .75); smile.rotation.z = Math.PI; g.add(smile);
-  g.add(mesh(new THREE.SphereGeometry(.07, 14, 10), MAT.blush, -.33, -.08, .68).translateZ(.01)); g.children[g.children.length-1].scale.set(1.4, 1, .7);
-  g.add(mesh(new THREE.SphereGeometry(.07, 14, 10), MAT.blush, .33, -.08, .68).translateZ(.01)); g.children[g.children.length-1].scale.set(1.4, 1, .7);
-  const earGeo = new THREE.CylinderGeometry(.17, .17, .14, 24);
-  const earL = mesh(earGeo, MAT.pinkSoft, -.68, .04, 0); earL.rotation.z = Math.PI/2; g.add(earL);
-  const earR = mesh(earGeo, MAT.pinkSoft, .68, .04, 0); earR.rotation.z = Math.PI/2; g.add(earR);
-  g.add(mesh(new THREE.CylinderGeometry(.1, .1, .04, 20), MAT.pink, -.76, .04, 0).rotateZ(Math.PI/2));
-  g.add(mesh(new THREE.CylinderGeometry(.1, .1, .04, 20), MAT.pink, .76, .04, 0).rotateZ(Math.PI/2));
-  const nub = mesh(new THREE.CylinderGeometry(.09, .11, .1, 20), MAT.metal, 0, .62, 0); g.add(nub);
-  return { group: g, refs: { eyes: [eL, eR] } };
+  const h = mesh(new THREE.SphereGeometry(.7, 40, 28), MAT.white); h.scale.set(1.06, .92, .95); h.castShadow = true; g.add(h);
+  const visor = mesh(new THREE.SphereGeometry(.5, 40, 28), MAT.plate, 0, 0, .43); visor.scale.set(1.12, .82, .6); g.add(visor);
+  const eyes = [-.21, .21].map(x => { const e = new THREE.Group(); e.position.set(x, .02, .73);
+    e.add(mesh(new THREE.TorusGeometry(.085, .022, 8, 20, Math.PI), MAT.face)); g.add(e); return e; });
+  const smile = mesh(new THREE.TorusGeometry(.05, .016, 8, 16, Math.PI), MAT.face, 0, -.07, .74); smile.rotation.z = Math.PI; g.add(smile);
+  for (const sx of [-1,1]){
+    const b = mesh(new THREE.SphereGeometry(.065, 14, 10), MAT.blush, sx*.33, -.11, .665); b.scale.set(1.3, .8, .4); g.add(b);
+    const ear = mesh(new THREE.SphereGeometry(.26, 28, 20), MAT.pinkSoft, sx*.73, 0, 0); ear.scale.set(.6, 1.15, 1); g.add(ear);
+  }
+  return { group: g, refs: { eyes } };
 }
 function buildAntenna(){
   const g = new THREE.Group();
@@ -973,8 +951,8 @@ function buildAntenna(){
 function buildHeart(){
   const g = new THREE.Group();
   const h = mesh(new THREE.IcosahedronGeometry(.27, 0), MAT.heart); g.add(h);
-  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: TEX.glow, color: 0xff8fb8, transparent:true, opacity:.6, depthWrite:false, blending:THREE.AdditiveBlending }));
-  glow.scale.setScalar(1.5); g.add(glow);
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: TEX.glow, color: 0xff8fb8, transparent:true, opacity:.18, depthWrite:false, blending:THREE.AdditiveBlending }));
+  glow.scale.setScalar(.75); g.add(glow);
   return { group: g, refs: { heart: h, glow } };
 }
 function buildArm(side){
@@ -990,11 +968,12 @@ function buildLeg(side){
   const g = new THREE.Group();
   g.add(mesh(new THREE.SphereGeometry(.18, 20, 16), MAT.metal));
   const shin = mesh(capsuleGeom(.17, .1, 12), MAT.cream, 0, -.25, 0); shin.castShadow = true; g.add(shin);
+  const band = mesh(new THREE.TorusGeometry(.17, .04, 10, 24), MAT.lav, 0, -.3, 0); band.rotation.x = Math.PI/2; g.add(band);
   const foot = mesh(new THREE.SphereGeometry(.24, 24, 18), MAT.pink, 0, -.44, .07); foot.scale.set(1, .45, 1.3); foot.castShadow = true; g.add(foot);
   return { group: g, refs: { foot } };
 }
 const PART_DEFS = [
-  { key:'antenna', en:'Antenna', th:'เสาอากาศ', color:0xff6fae, socket:[0, 2.7, 0], rot:[0,0,0], home:[-1.55, .75, 1.55], homeP:[-1.8, 3.75, .2], snapR:.8, labelY:.8, build:buildAntenna },
+  { key:'antenna', en:'Antenna', th:'เสาอากาศ', color:0xff6fae, socket:[.3, 2.66, 0], rot:[0,0,0], home:[-1.55, .75, 1.55], homeP:[-1.8, 3.75, .2], snapR:.8, labelY:.8, build:buildAntenna },
   { key:'head', en:'Head', th:'หัว', color:0x9f86ff, socket:[0, 2.15, 0], rot:[0,0,0], home:[-2.5, 1.05, 1.0], homeP:[-1.8, 1.15, .8], snapR:1.05, labelY:1.15, build:buildHead },
   { key:'heart', en:'Heart', th:'หัวใจ', color:0xff6f9e, socket:[0, 1.3, .47], rot:[0,0,0], home:[-.55, .55, 2.25], homeP:[1.8, .55, .6], snapR:.7, labelY:.55, build:buildHeart },
   { key:'armL', en:'Right arm', th:'แขนขวา', color:0x5fe0bd, socket:[.66, 1.62, 0], rot:[0,0,-.2], home:[2.45, 1.0, 1.15], homeP:[1.8, 1.95, .2], snapR:.8, labelY:.9, build:()=>buildArm(1) },
@@ -1011,15 +990,10 @@ function createRobot(withLabels){
   const torso = mesh(capsuleGeom(.58, .4, 22), MAT.cream, 0, 1.18, 0); torso.scale.set(1, 1, .82); torso.castShadow = true; torso.receiveShadow = true; root.add(torso);
   const shoulderTop = mesh(new THREE.SphereGeometry(.4, 24, 16), MAT.mint, 0, 1.9, 0); shoulderTop.scale.set(1, .3, .9); root.add(shoulderTop);
   root.add(mesh(new THREE.CylinderGeometry(.17, .21, .18, 20), MAT.metal, 0, 1.98, 0));
-  const panel = mesh(new THREE.CylinderGeometry(.4, .4, .06, 36), MAT.lavSoft, 0, 1.3, .43); panel.rotation.x = Math.PI/2; panel.scale.set(1, 1, .95); root.add(panel);
-  const ring = mesh(new THREE.TorusGeometry(.22, .05, 12, 36), MAT.lav, 0, 1.3, .475); root.add(ring);
-  const inner = mesh(new THREE.CircleGeometry(.2, 28), MAT.dark, 0, 1.3, .468); root.add(inner);
-  const belly = mesh(new THREE.SphereGeometry(.36, 28, 20), MAT.pinkSoft, 0, .82, .3); belly.scale.set(1, .62, .32); root.add(belly);
-  root.add(mesh(new THREE.CylinderGeometry(.05, .05, .04, 14), MAT.metal, -.34, 1.55, .41).rotateX(Math.PI/2));
-  root.add(mesh(new THREE.CylinderGeometry(.05, .05, .04, 14), MAT.metal, .34, 1.55, .41).rotateX(Math.PI/2));
-  const collar = mesh(new THREE.TorusGeometry(.3, .06, 10, 36), MAT.lav, 0, 1.72, 0); collar.rotation.x = Math.PI/2; collar.scale.z = .85; root.add(collar);
-  // belly lights
-  for (let i=0;i<3;i++){ const b = mesh(new THREE.SphereGeometry(.045, 12, 10), MAT.sun, -.22 + i*.22, .78, .4); root.add(b); }
+  const frame = mesh(new THREE.SphereGeometry(.34, 32, 20), MAT.lavSoft, 0, 1.3, .41); frame.scale.set(1.15, .9, .24); root.add(frame);
+  for (const x of [-.13,.13]){ const k = mesh(new THREE.SphereGeometry(.07, 14, 10), MAT.lav, x, .99, .47); k.scale.set(1.2, 1, .4); root.add(k); }
+  const belt = mesh(new THREE.TorusGeometry(.55, .065, 10, 40), MAT.lav, 0, .86, 0); belt.rotation.x = Math.PI/2; belt.scale.y = .83; root.add(belt);
+  const collar = mesh(new THREE.TorusGeometry(.33, .08, 10, 36), MAT.lavSoft, 0, 1.73, 0); collar.rotation.x = Math.PI/2; root.add(collar);
   // back thruster
   const thr = mesh(new THREE.CylinderGeometry(.2, .1, .25, 16), MAT.metal, 0, 1.15, -.52); thr.rotation.x = Math.PI/2; root.add(thr);
   const flame = new THREE.Sprite(new THREE.SpriteMaterial({ map: TEX.glow, color: 0x9fe8ff, transparent:true, opacity:.5, depthWrite:false, blending:THREE.AdditiveBlending }));
@@ -1036,7 +1010,7 @@ function createRobot(withLabels){
     ghost.position.fromArray(d.socket); ghost.rotation.set(0,0,0);
     root.add(ghost);
     let label = null;
-    if (withLabels){ label = textSprite(d.en, '#4a3d73', cssColor(d.color)); root.add(label); }
+    if (withLabels){ label = textSprite(d.en, '#2b2148', cssColor(d.color)); root.add(label); }
     const ringSpr = new THREE.Sprite(new THREE.SpriteMaterial({ map: TEX.ring, color: d.color, transparent:true, opacity:.9, depthWrite:false, blending:THREE.AdditiveBlending }));
     ringSpr.scale.setScalar(1.5); ringSpr.visible = false; root.add(ringSpr);
     const p = { def: d, key: d.key, en: d.en, th: d.th, color: d.color, group: g, refs: g.userData.refs, ghost, ghostMat, label, ringSpr,
@@ -1203,20 +1177,20 @@ const scenes = {};
 
 function buildMenuScene(){
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x2b2460);
-  scene.fog = new THREE.Fog(0x2b2460, 20, 70);
+  scene.background = skyTexture();
+  scene.fog = new THREE.Fog(0x3b357c, 20, 70);
   addLights(scene);
   scene.userData.starPts = addStarfield(scene, 1100, 80);
   addNebula(scene, 1);
-  const big = decoPlanet(3.6, 0xffb6d8, { ring:0xffe0a8, spots:7, atm:0xffd0ea, moon:0xfff0b8 });
+  const big = decoPlanet(3.6, 0x8c86e0, { ring:0xf2c6a0, spots:7, atm:0xffd0ea, moon:0xfff0b8 });
   big.position.set(6, -4.2, -10); scene.add(big);
-  const moon2 = decoPlanet(1.15, 0x9ff0d9, { spots:3, atm:0xc0fff2, moon:0xffffff });
+  const moon2 = decoPlanet(1.15, 0xb294d8, { spots:3, atm:0xc0fff2, moon:0xffffff });
   moon2.position.set(-6.2, 2.8, -7.5); scene.add(moon2);
   const ast1 = toyAsteroid(.55, 0xb5a1ff); ast1.position.set(-4.2, -1.4, 1.2); scene.add(ast1);
-  const ast2 = toyAsteroid(.38, 0xffcf5c); ast2.position.set(3.9, 1.6, -1.2); scene.add(ast2);
-  const ast3 = toyAsteroid(.7, 0x8fe8cf); ast3.position.set(7.5, 3.2, -5); scene.add(ast3);
+  const ast2 = toyAsteroid(.38, 0xf0cc8a); ast2.position.set(3.9, 1.6, -1.2); scene.add(ast2);
+  const ast3 = toyAsteroid(.7, 0xb9aef0); ast3.position.set(7.5, 3.2, -5); scene.add(ast3);
   const plat = mesh(new THREE.CylinderGeometry(1.85, 2.05, .36, 48), MAT.lavSoft, 0, -.18, 0); plat.receiveShadow = true; scene.add(plat);
-  const rim = mesh(new THREE.TorusGeometry(1.86, .08, 12, 72), MAT.pink, 0, 0, 0); rim.rotation.x = Math.PI/2; scene.add(rim);
+  const rim = mesh(new THREE.TorusGeometry(1.86, .08, 12, 72), MAT.lav, 0, 0, 0); rim.rotation.x = Math.PI/2; scene.add(rim);
   scene.add(mesh(new THREE.CylinderGeometry(1.45, 1.45, .06, 48), MAT.cream, 0, .01, 0));
   for (let i=0;i<8;i++){ const a = i/8*Math.PI*2; scene.add(mesh(new THREE.SphereGeometry(.07, 10, 8), MAT.sun, Math.cos(a)*1.65, .04, Math.sin(a)*1.65)); }
   addIsland(scene, 2.7);
@@ -1229,29 +1203,29 @@ function buildMenuScene(){
 
 function buildRepairScene(){
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x322a6b);
-  scene.fog = new THREE.Fog(0x322a6b, 17, 50);
+  scene.background = skyTexture();
+  scene.fog = new THREE.Fog(0x3b357c, 17, 50);
   addLights(scene, { key:0xfff0dc, int:1.05 });
   scene.userData.starPts = addStarfield(scene, 1000, 80);
   addNebula(scene, 1.2);
-  const bp = decoPlanet(2.8, 0xb9a6ff, { ring:0x9ff0d9, spots:6, atm:0xd8ccff, moon:0xffe9a8 });
+  const bp = decoPlanet(2.8, 0x8c86e0, { ring:0xf2c6a0, spots:6, atm:0xd8ccff, moon:0xffe9a8 });
   bp.position.set(-8.5, 6.5, -15); scene.add(bp);
-  const bp2 = decoPlanet(1.2, 0xffcf5c, { spots:2, atm:0xffe9b0 }); bp2.position.set(9, 5.5, -13); scene.add(bp2);
+  const bp2 = decoPlanet(1.2, 0xc29ad6, { spots:2, atm:0xffe9b0 }); bp2.position.set(9, 5.5, -13); scene.add(bp2);
   // workshop floor
-  const floor = mesh(new THREE.CylinderGeometry(4.5, 4.7, .32, 64), smat(0x8f7ad6), 0, -.16, 0); floor.receiveShadow = true; scene.add(floor);
-  const top = mesh(new THREE.CylinderGeometry(4.3, 4.3, .06, 64), smat(0xe9ddff), 0, .02, 0); top.receiveShadow = true; scene.add(top);
-  const rim = mesh(new THREE.TorusGeometry(4.32, .1, 12, 90), MAT.pink, 0, .04, 0); rim.rotation.x = Math.PI/2; scene.add(rim);
-  const rug = mesh(new THREE.CylinderGeometry(1.35, 1.35, .04, 48), smat(0xf49ac1), 0, .06, 0); rug.receiveShadow = true; scene.add(rug);
+  const floor = mesh(new THREE.CylinderGeometry(4.5, 4.7, .32, 64), smat(0x6f66b8), 0, -.16, 0); floor.receiveShadow = true; scene.add(floor);
+  const top = mesh(new THREE.CylinderGeometry(4.3, 4.3, .06, 64), smat(0xc4b8ee), 0, .02, 0); top.receiveShadow = true; scene.add(top);
+  const rim = mesh(new THREE.TorusGeometry(4.32, .1, 12, 90), MAT.lav, 0, .04, 0); rim.rotation.x = Math.PI/2; scene.add(rim);
+  const rug = mesh(new THREE.CylinderGeometry(1.35, 1.35, .04, 48), smat(0x9d91dc), 0, .06, 0); rug.receiveShadow = true; scene.add(rug);
   const rug2 = mesh(new THREE.TorusGeometry(1.35, .035, 8, 64), MAT.white, 0, .09, 0); rug2.rotation.x = Math.PI/2; scene.add(rug2);
   // dashed dots around rug
   for (let i=0;i<16;i++){ const a = i/16*Math.PI*2; const d = mesh(new THREE.SphereGeometry(.05, 10, 8), MAT.lav, Math.cos(a)*2.0, .06, Math.sin(a)*2.0); d.scale.y = .5; scene.add(d); }
   // floating workshop props (background)
   const props = new THREE.Group();
-  const gear1 = makeGear(.8, 9, 0xffcf5c); gear1.position.set(-5.5, 2.6, -5); props.add(gear1);
-  const gear2 = makeGear(.5, 7, 0x8fe8cf); gear2.position.set(-4.4, 1.6, -5.5); props.add(gear2);
-  const gear3 = makeGear(.65, 8, 0xff9cc3); gear3.position.set(5.6, 3.4, -6); props.add(gear3);
-  const crate = makeCrate(1.1, .9, .9, 0xff9cc3); crate.position.set(5.2, -.6, -2.5); crate.rotation.y = -.4; props.add(crate);
-  const crate2 = makeCrate(.8, .7, .7, 0x8fe8cf); crate2.position.set(-5.4, -.9, -2); crate2.rotation.y = .5; props.add(crate2);
+  const gear1 = makeGear(.8, 9, 0xf0cc8a); gear1.position.set(-5.5, 2.6, -5); props.add(gear1);
+  const gear2 = makeGear(.5, 7, 0xb9aef0); gear2.position.set(-4.4, 1.6, -5.5); props.add(gear2);
+  const gear3 = makeGear(.65, 8, 0xc7a6dc); gear3.position.set(5.6, 3.4, -6); props.add(gear3);
+  const crate = makeCrate(1.1, .9, .9, 0xc7a6dc); crate.position.set(5.2, -.6, -2.5); crate.rotation.y = -.4; props.add(crate);
+  const crate2 = makeCrate(.8, .7, .7, 0xb9aef0); crate2.position.set(-5.4, -.9, -2); crate2.rotation.y = .5; props.add(crate2);
   const bolt = mesh(new THREE.CylinderGeometry(.25, .25, .18, 6), MAT.metal, 3.4, .12, 1.6); bolt.rotation.set(1.2, .3, .4); props.add(bolt);
   scene.add(props);
   addIsland(scene, 4.7).position.y = -.05;
@@ -1266,18 +1240,18 @@ function buildRepairScene(){
 
 function buildShootScene(){
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x1c1a48);
-  scene.fog = new THREE.Fog(0x1c1a48, 26, 80);
+  scene.background = skyTexture();
+  scene.fog = new THREE.Fog(0x3b357c, 26, 80);
   addLights(scene, { key:0xfff0dc, int:1.05, shadow:true });
   scene.userData.starPts = addStarfield(scene, 1200, 90);
   addNebula(scene, 1.6);
-  const far = decoPlanet(5.2, 0xffa8c8, { ring:0xc9b3ff, spots:9, atm:0xffc0dc, moon:0xfff0b8 });
+  const far = decoPlanet(5.2, 0xb294d8, { ring:0xc9b3ff, spots:9, atm:0xffc0dc, moon:0xfff0b8 });
   far.position.set(-10, 8, -32); scene.add(far);
-  const far2 = decoPlanet(2.2, 0x8fe8cf, { spots:4, atm:0xb9fff0, flat:true }); far2.position.set(11, 10, -30); scene.add(far2);
-  const m1 = decoPlanet(.9, 0xffd6a8, { spots:2 }); m1.position.set(8, 3.5, -16); scene.add(m1);
+  const far2 = decoPlanet(2.2, 0x8c86e0, { spots:4, atm:0xb9fff0, flat:true }); far2.position.set(11, 10, -30); scene.add(far2);
+  const m1 = decoPlanet(.9, 0xf2c6a0, { spots:2 }); m1.position.set(8, 3.5, -16); scene.add(m1);
   const m2 = decoPlanet(.6, 0xd9ccff, { spots:1 }); m2.position.set(-7.5, 1.5, -14); scene.add(m2);
   const ast1 = toyAsteroid(.5, 0xb5a1ff); ast1.position.set(-4.8, 5.2, -9); scene.add(ast1);
-  const ast2 = toyAsteroid(.35, 0xffcf5c); ast2.position.set(4.6, 6, -8); scene.add(ast2);
+  const ast2 = toyAsteroid(.35, 0xf0cc8a); ast2.position.set(4.6, 6, -8); scene.add(ast2);
   [far,far2,m1,m2,ast1,ast2].forEach(o=>o.visible=false);
   const planetGroup = new THREE.Group(); scene.add(planetGroup);
   const cannon = createCannon(); cannon.position.set(-2.3, -1.7, .4); scene.add(cannon); cannon.visible=false;
@@ -1309,7 +1283,7 @@ function setCam(key){
   const wide = camera.aspect > 1.1;
   const P = {
     title:  wide ? { c:[-1.25, 1.5, 0], hw:2.2, hh:2.25, tilt:.04 } : { c:[0, 1.55, 0], hw:2.3, hh:3.5, tilt:.04 },
-    menu:   wide ? { c:[0, 1.45, 0], hw:2.4, hh:3.1, tilt:.05 } : { c:[0, 1.5, 0], hw:2.2, hh:3.8, tilt:.05 },
+    menu:   wide ? { c:[0, 1.75, 0], hw:2.4, hh:3.9, tilt:.05 } : { c:[0, 1.7, 0], hw:2.2, hh:4.3, tilt:.05 },
     repair: wide ? { c:[0, 1.55, 0], hw:3.9*layoutK + .3, hh:2.7, tilt:.22 } : { c:[0, 1.8, 0], hw:2.75, hh:3.6, tilt:.08 },
     shoot:  wide ? { c:[0, .55, 0], hw:4.4*layoutK + .4, hh:3.45, tilt:.0 } : { c:[0, 1.3, 0], hw:2.6, hh:3.4, tilt:.0 }
   }[key];
@@ -1438,7 +1412,7 @@ function startRepair(){
     p.ghost.visible = true; p.ghostMat.opacity = .32; p.ringSpr.visible = false;
     if (p.label) p.label.visible = true;
   }
-  MAT.antenna.emissiveIntensity = .6; MAT.heart.emissiveIntensity = 1;
+  MAT.antenna.emissiveIntensity = .6; MAT.heart.emissiveIntensity = .35;
   setPill('01', 'Repair the robot', 'ประกอบหุ่นยนต์');
   $('repairHud').classList.remove('hidden');
   $('shootHud').classList.add('hidden');
@@ -1459,7 +1433,7 @@ function updateRepair(dt, t){
   if (R.alive) root.position.y = Math.abs(Math.sin(t*3.2))*.26;
   else root.position.y = Math.sin(t*1.3)*.03;
   if (robot.byKey.antenna.locked) MAT.antenna.emissiveIntensity = .8 + Math.sin(t*4)*.4;
-  if (robot.byKey.heart.locked){ MAT.heart.emissiveIntensity = 1 + Math.sin(t*5)*.35; }
+  if (robot.byKey.heart.locked){ MAT.heart.emissiveIntensity = .35 + Math.sin(t*5)*.15; }
   blink(robot, dt, R.alive ? .3 : 1);
   if (R.alive){
     const aL = robot.byKey.armL.group, aR = robot.byKey.armR.group, head = robot.byKey.head.group;
@@ -2219,17 +2193,18 @@ function animate(now){
 const ROBOT_COLORS = [
   { pink:0xff86bb, pinkSoft:0xffaed0, cream:0xffe2bd, mint:0x72e3c2 },
   { pink:0x3fcfaa, pinkSoft:0x9ff0d9, cream:0xe3fff4, mint:0xffaed0 },
-  { pink:0x4aa8ff, pinkSoft:0xaad8ff, cream:0xe6f3ff, mint:0xffd66b }
+  { pink:0x4aa8ff, pinkSoft:0xaad8ff, cream:0xe6f3ff, mint:0xffd66b },
+  { pink:0xe6ddfc, pinkSoft:0xc9b8f4, cream:0xf1ebff, mint:0xece5ff }
 ];
 function setRobotColor(i){
   i = ROBOT_COLORS[i] ? i : 0;
   Object.entries(ROBOT_COLORS[i]).forEach(([k,c]) => MAT[k].color.setHex(c));
   document.querySelectorAll('.colors button').forEach(b => b.classList.toggle('on', +b.dataset.c === i));
-  try { localStorage.setItem('robotColor', i); } catch(e){}
+  try { localStorage.setItem('robotColor2', i); } catch(e){}
 }
 function wireUI(){
   document.querySelectorAll('.colors button').forEach(b => b.onclick = () => { SFX.pop(); setRobotColor(+b.dataset.c); });
-  let saved = 0; try { saved = +localStorage.getItem('robotColor') || 0; } catch(e){}
+  let saved = 3; try { const v = localStorage.getItem('robotColor2'); if (v !== null) saved = +v; } catch(e){}
   setRobotColor(saved);
   document.querySelectorAll('#levels [data-lv]').forEach(b => b.onclick = () => { SFX.click(); beginShoot(b.dataset.lv); });
   $('btnStart').addEventListener('click', () => { AU.init(); AU.resume(); MUSIC.start(); SFX.click(); playStory(() => { scenes.menu.userData.wave = 2.5; toMenu(); }); });
